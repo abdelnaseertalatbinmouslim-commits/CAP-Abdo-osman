@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cap. Abdo Osman | Professional Athlete</title>
+    <title>BooD@ Osman | Kickboxing & Fitness Coach</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Font Awesome Icons -->
@@ -22,36 +22,54 @@
             font-family: 'Syne', sans-serif;
         }
 
-        /* Ambient animated backgrounds */
-        .glow-sphere {
+        /* Background Video Wrapper */
+        .video-bg-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -2;
+            overflow: hidden;
+        }
+
+        .video-bg-container video {
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
             position: absolute;
-            border-radius: 50%;
-            filter: blur(120px);
-            opacity: 0.45;
-            z-index: 0;
-            pointer-events: none;
-            animation: floatGlow 12s infinite alternate ease-in-out;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            object-fit: cover;
         }
 
-        @keyframes floatGlow {
-            0% { transform: translate(0, 0) scale(1); }
-            100% { transform: translate(30px, -40px) scale(1.2); }
+        /* Dark glass overlay to ensure high readability */
+        .video-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(10, 5, 25, 0.75) 0%, rgba(3, 0, 10, 0.95) 100%);
+            z-index: -1;
         }
 
-        /* Advanced Glassmorphism */
+        /* Advanced Glassmorphism for the Main Panel */
         .glass-panel {
-            background: rgba(10, 5, 20, 0.4);
-            backdrop-filter: blur(30px);
-            -webkit-backdrop-filter: blur(30px);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            background: rgba(8, 4, 18, 0.55);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.8);
         }
 
         /* Glass buttons with dynamic hover/tap shine and colored neon shadows */
         .action-card {
-            background: rgba(255, 255, 255, 0.02);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
             border: 1px solid rgba(255, 255, 255, 0.05);
             transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
             position: relative;
@@ -68,7 +86,7 @@
             background: linear-gradient(
                 90deg,
                 transparent,
-                rgba(255, 255, 255, 0.08),
+                rgba(255, 255, 255, 0.1),
                 transparent
             );
             transition: all 0.6s ease;
@@ -80,64 +98,68 @@
 
         /* Specific Button Hover Neon Glows */
         .btn-wa-main:hover {
-            border-color: rgba(34, 197, 94, 0.4);
-            box-shadow: 0 0 25px rgba(34, 197, 94, 0.15);
-            background: rgba(34, 197, 94, 0.03);
-            transform: translateY(-3px) scale(1.01);
+            border-color: rgba(34, 197, 94, 0.5);
+            box-shadow: 0 0 25px rgba(34, 197, 94, 0.2);
+            background: rgba(34, 197, 94, 0.05);
+            transform: translateY(-3px) scale(1.02);
         }
         .btn-wa-sec:hover {
-            border-color: rgba(16, 185, 129, 0.4);
-            box-shadow: 0 0 25px rgba(16, 185, 129, 0.15);
-            background: rgba(16, 185, 129, 0.03);
-            transform: translateY(-3px) scale(1.01);
+            border-color: rgba(16, 185, 129, 0.5);
+            box-shadow: 0 0 25px rgba(16, 185, 129, 0.2);
+            background: rgba(16, 185, 129, 0.05);
+            transform: translateY(-3px) scale(1.02);
         }
         .btn-insta:hover {
-            border-color: rgba(236, 72, 153, 0.4);
-            box-shadow: 0 0 25px rgba(236, 72, 153, 0.15);
-            background: rgba(236, 72, 153, 0.03);
-            transform: translateY(-3px) scale(1.01);
+            border-color: rgba(236, 72, 153, 0.5);
+            box-shadow: 0 0 25px rgba(236, 72, 153, 0.2);
+            background: rgba(236, 72, 153, 0.05);
+            transform: translateY(-3px) scale(1.02);
         }
         .btn-tiktok:hover {
-            border-color: rgba(255, 255, 255, 0.3);
-            box-shadow: 0 0 25px rgba(255, 255, 255, 0.1);
-            background: rgba(255, 255, 255, 0.03);
-            transform: translateY(-3px) scale(1.01);
+            border-color: rgba(255, 255, 255, 0.4);
+            box-shadow: 0 0 25px rgba(255, 255, 255, 0.15);
+            background: rgba(255, 255, 255, 0.05);
+            transform: translateY(-3px) scale(1.02);
         }
         .btn-fb:hover {
-            border-color: rgba(59, 130, 246, 0.4);
-            box-shadow: 0 0 25px rgba(59, 130, 246, 0.15);
-            background: rgba(59, 130, 246, 0.03);
-            transform: translateY(-3px) scale(1.01);
+            border-color: rgba(59, 130, 246, 0.5);
+            box-shadow: 0 0 25px rgba(59, 130, 246, 0.2);
+            background: rgba(59, 130, 246, 0.05);
+            transform: translateY(-3px) scale(1.02);
         }
 
-        /* Beautiful rotating neon ring on photo */
+        /* Rotating neon ring on photo */
         @keyframes rotateRing {
             100% { transform: rotate(360deg); }
         }
         .neon-ring {
-            background: linear-gradient(135deg, #3b82f6, #8b5cf6, #ec4899, #3b82f6);
+            background: linear-gradient(135deg, #ef4444, #f97316, #b91c1c, #ef4444); /* Red athletic fighting theme */
             background-size: 300% 300%;
             animation: rotateRing 6s linear infinite, glowShift 3s ease-in-out infinite alternate;
         }
 
         @keyframes glowShift {
-            0% { filter: drop-shadow(0 0 5px rgba(139, 92, 246, 0.5)); }
-            100% { filter: drop-shadow(0 0 15px rgba(236, 72, 153, 0.8)); }
+            0% { filter: drop-shadow(0 0 5px rgba(239, 68, 68, 0.5)); }
+            100% { filter: drop-shadow(0 0 15px rgba(249, 115, 22, 0.8)); }
         }
     </style>
 </head>
-<body class="min-h-screen text-slate-200 flex items-center justify-center p-4 relative overflow-hidden">
+<body class="min-h-screen text-slate-200 flex items-center justify-center p-4 relative">
 
-    <!-- Radial backdrop mask -->
-    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(16,10,40,0.3),rgba(3,0,10,1))] z-0"></div>
+    <!-- Background Video -->
+    <div class="video-bg-container">
+        <!-- تم استخدام فيديو رياضي قتالي عالي الجودة ومناسب جداً للـ Kickboxing -->
+        <video autoplay loop muted playsinline poster="https://images.unsplash.com/photo-1599058917212-d750089bc07e?q=80&w=1000">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-boxer-training-in-the-gym-43034-large.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
 
-    <!-- Dynamic Glowing Ambient Blobs -->
-    <div class="glow-sphere w-[300px] h-[300px] bg-blue-600 top-10 left-[-50px] animate-pulse"></div>
-    <div class="glow-sphere w-[350px] h-[350px] bg-purple-600 bottom-[-50px] right-[-50px]" style="animation-delay: -3s;"></div>
-    <div class="glow-sphere w-[250px] h-[250px] bg-pink-600 top-[40%] left-[50%] -translate-x-1/2 -translate-y-1/2 opacity-20" style="animation-delay: -6s;"></div>
+    <!-- Video Overlay Mask -->
+    <div class="video-overlay"></div>
 
     <!-- Card Wrapper -->
-    <div class="w-full max-w-md glass-panel rounded-[2.5rem] p-6 md:p-8 relative z-10 shadow-3xl">
+    <div class="w-full max-w-md glass-panel rounded-[2.5rem] p-6 md:p-8 relative z-10 shadow-3xl my-6">
         
         <!-- Header Profiling -->
         <div class="flex flex-col items-center text-center relative z-10 mb-8">
@@ -146,11 +168,11 @@
             <div class="relative w-36 h-36 mb-5 p-1 rounded-full overflow-visible">
                 <div class="absolute inset-0 rounded-full neon-ring"></div>
                 <div class="w-full h-full rounded-full overflow-hidden relative z-10 border-[3px] border-[#0c051a]">
-                    <img src="IMG-20260714-WA0017.jpg" alt="Cap. Abdo Osman" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                    <img src="IMG-20260714-WA0017.jpg" alt="BooD@ Osman" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
                 </div>
-                <!-- Premium Gold/Blue verified badge -->
-                <div class="absolute bottom-2 right-2 bg-blue-500 text-white rounded-full p-1 z-20 flex items-center justify-center shadow-lg border-2 border-[#0c051a]">
-                    <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                <!-- Premium Gold/Red verified badge -->
+                <div class="absolute bottom-2 right-2 bg-red-600 text-white rounded-full p-1.5 z-20 flex items-center justify-center shadow-lg border-2 border-[#0c051a]">
+                    <svg class="w-3.5 h-3.5 text-white" fill="currentColor" viewBox="0 0 20 20">
                         <path d="M6.267 3.455a.75.75 0 00-.708-.523H4.5a2.5 2.5 0 00-2.5 2.5v1.059a.75.75 0 00.523.708L3.5 7.5v5l-1.477.313a.75.75 0 00-.523.708V14.5a2.5 2.5 0 002.5 2.5h1.059a.75.75 0 00.708-.523L6.5 16.5h7l.277.532a.75.75 0 00.708.523h1.059a2.5 2.5 0 002.5-2.5v-1.059a.75.75 0 00-.523-.708L16.5 12.5v-5l1.477-.313a.75.75 0 00.523-.708V5.441a2.5 2.5 0 00-2.5-2.5h-1.059a.75.75 0 00-.708.523L13.5 3.5h-7zM10 7a1 1 0 110 2 1 1 0 010-2zm1.293 4.293a1 1 0 10-1.414 1.414L10 12.414l-.879-.879a1 1 0 10-1.414 1.414l1.586 1.586a1 1 0 001.414 0l1.586-1.586z" />
                     </svg>
                 </div>
@@ -158,15 +180,15 @@
 
             <!-- Title & Bio Info -->
             <h1 class="title-font text-3xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-white via-slate-100 to-slate-400">
-                CAP. ABDO OSMAN
+                BooD@ Osman
             </h1>
-            <p class="text-blue-400 font-bold text-xs tracking-widest mt-1.5 uppercase flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-green-400 animate-ping"></span>
-                Professional Athletic Coach
+            <p class="text-red-500 font-bold text-xs tracking-widest mt-1.5 uppercase flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-red-500 animate-ping"></span>
+                Kickboxing & Athletic Coach
             </p>
             
-            <p class="text-slate-400 text-sm max-w-xs mt-3 leading-relaxed">
-                Unlock your absolute physical potential. Connect instantly for personalized training & guidance.
+            <p class="text-slate-300 text-sm max-w-xs mt-3 leading-relaxed">
+                Break limits, build power. Connect instantly for professional martial arts training & fitness coaching.
             </p>
         </div>
 
@@ -255,10 +277,10 @@
 
         </div>
 
-        <!-- Signature -->
+        <!-- Developer Signature[span_0](start_span)[span_0](end_span) -->
         <div class="mt-8 pt-6 border-t border-slate-800/60 text-center relative z-10">
             <p class="text-xs text-slate-500 tracking-widest uppercase">
-                Developed by <span class="text-blue-500 font-extrabold hover:text-purple-400 transition-colors duration-300 cursor-pointer">Eng. Abdel Nasser</span>
+                Developed by <span class="text-red-500 font-extrabold hover:text-orange-400 transition-colors duration-300 cursor-pointer">Eng. Abdel Nasser</span>[span_1](start_span)[span_1](end_span)
             </p>
         </div>
 
