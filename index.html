@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cap. Abdo Osman | Digital Card</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts (Poppins) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: radial-gradient(circle at top, #1e1b4b 0%, #090514 100%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glass-btn {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-btn:hover {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: rgba(255, 255, 255, 0.25);
+            transform: translateY(-2px);
+        }
+        /* Neon Glow Effect for Profile */
+        .profile-glow {
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+        }
+    </style>
+</head>
+<body class="min-h-screen text-gray-100 flex items-center justify-center p-4">
+
+    <!-- Card Container -->
+    <div class="w-full max-w-md glass-card rounded-3xl p-6 md:p-8 shadow-2xl relative overflow-hidden">
+        
+        <!-- Decorative Ambient Light Backgrounds -->
+        <div class="absolute -top-24 -left-24 w-48 h-48 bg-blue-600 rounded-full blur-[80px] opacity-40"></div>
+        <div class="absolute -bottom-24 -right-24 w-48 h-48 bg-purple-600 rounded-full blur-[80px] opacity-40"></div>
+
+        <!-- Header / Profile Section -->
+        <div class="flex flex-col items-center text-center relative z-10 mb-8">
+            <!-- Profile Image Container with Animated Border -->
+            <div class="relative w-32 h-32 mb-4 group">
+                <div class="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full animate-spin duration-[8000ms] opacity-75 blur-sm"></div>
+                <img src="IMG-20260714-WA0017.jpg" alt="Cap. Abdo Osman" class="w-full h-full object-cover rounded-full border-4 border-slate-900 relative z-10 profile-glow">
+                <!-- Verified Badge -->
+                <div class="absolute bottom-1 right-1 bg-blue-500 text-white rounded-full p-1.5 z-20 flex items-center justify-center shadow-lg border-2 border-slate-900">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M6.267 3.455a.75.75 0 00-.708-.523H4.5a2.5 2.5 0 00-2.5 2.5v1.059a.75.75 0 00.523.708L3.5 7.5v5l-1.477.313a.75.75 0 00-.523.708V14.5a2.5 2.5 0 002.5 2.5h1.059a.75.75 0 00.708-.523L6.5 16.5h7l.277.532a.75.75 0 00.708.523h1.059a2.5 2.5 0 002.5-2.5v-1.059a.75.75 0 00-.523-.708L16.5 12.5v-5l1.477-.313a.75.75 0 00.523-.708V5.441a2.5 2.5 0 00-2.5-2.5h-1.059a.75.75 0 00-.708.523L13.5 3.5h-7zM10 7a1 1 0 110 2 1 1 0 010-2zm1.293 4.293a1 1 0 10-1.414 1.414L10 12.414l-.879-.879a1 1 0 10-1.414 1.414l1.586 1.586a1 1 0 001.414 0l1.586-1.586z" />
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Name and Title -->
+            <h1 class="text-2xl font-extrabold tracking-wide bg-gradient-to-r from-white via-slate-100 to-gray-400 bg-clip-text text-transparent">
+                CAP. ABDO OSMAN
+            </h1>
+            <p class="text-blue-400 font-semibold text-sm tracking-widest mt-1 uppercase">
+                Professional Coach & Athlete
+            </p>
+            <div class="w-12 h-1 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full mt-3"></div>
+        </div>
+
+        <!-- Quick Connect Title -->
+        <p class="text-xs text-slate-400 font-semibold tracking-wider uppercase mb-3 px-1 text-center">Connect & Follow</p>
+
+        <!-- Social Links & Action Buttons -->
+        <div class="space-y-4 relative z-10">
+
+            <!-- WhatsApp 1 -->
+            <a href="https://wa.me/message/UUW2ZZTOI4OSB1" target="_blank" class="glass-btn flex items-center justify-between p-4 rounded-2xl group hover:shadow-[0_0_15px_rgba(34,197,94,0.3)]">
+                <div class="flex items-center space-x-4">
+                    <div class="w-12 h-12 bg-green-500/10 text-green-400 rounded-xl flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="font-bold text-sm text-slate-100">WhatsApp (Main)</p>
+                        <p class="text-xs text-green-400">Tap to chat directly</p>
+                    </div>
+                </div>
+                <i class="fas fa-chevron-right text-slate-500 group-hover:text-green-400 transition-colors"></i>
+            </a>
+
+            <!-- WhatsApp 2 -->
+            <a href="https://wa.me/qr/R2TEFBXPEBVBM1" target="_blank" class="glass-btn flex items-center justify-between p-4 rounded-2xl group hover:shadow-[0_0_15px_rgba(16,185,129,0.3)]">
+                <div class="flex items-center space-x-4">
+                    <div class="w-12 h-12 bg-emerald-500/10 text-emerald-400 rounded-xl flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="font-bold text-sm text-slate-100">WhatsApp (Secondary)</p>
+                        <p class="text-xs text-emerald-400">Scan QR or Message</p>
+                    </div>
+                </div>
+                <i class="fas fa-chevron-right text-slate-500 group-hover:text-emerald-400 transition-colors"></i>
+            </a>
+
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/cap_abdo_osman?igsh=Y3l0NnQwazJwMzZn" target="_blank" class="glass-btn flex items-center justify-between p-4 rounded-2xl group hover:shadow-[0_0_15px_rgba(236,72,153,0.3)]">
+                <div class="flex items-center space-x-4">
+                    <div class="w-12 h-12 bg-pink-500/10 text-pink-500 rounded-xl flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="font-bold text-sm text-slate-100">Instagram</p>
+                        <p class="text-xs text-slate-400">@cap_abdo_osman</p>
+                    </div>
+                </div>
+                <i class="fas fa-chevron-right text-slate-500 group-hover:text-pink-500 transition-colors"></i>
+            </a>
+
+            <!-- TikTok -->
+            <a href="https://www.tiktok.com/@capabdoosman?_r=1&_t=ZS-981b5ovQIEe" target="_blank" class="glass-btn flex items-center justify-between p-4 rounded-2xl group hover:shadow-[0_0_15px_rgba(255,255,255,0.2)]">
+                <div class="flex items-center space-x-4">
+                    <div class="w-12 h-12 bg-white/10 text-white rounded-xl flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                        <i class="fab fa-tiktok"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="font-bold text-sm text-slate-100">TikTok</p>
+                        <p class="text-xs text-slate-400">Watch latest videos</p>
+                    </div>
+                </div>
+                <i class="fas fa-chevron-right text-slate-500 group-hover:text-white transition-colors"></i>
+            </a>
+
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/share/19TTJ1jCxB/" target="_blank" class="glass-btn flex items-center justify-between p-4 rounded-2xl group hover:shadow-[0_0_15px_rgba(59,130,246,0.3)]">
+                <div class="flex items-center space-x-4">
+                    <div class="w-12 h-12 bg-blue-500/10 text-blue-400 rounded-xl flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                        <i class="fab fa-facebook-f"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="font-bold text-sm text-slate-100">Facebook</p>
+                        <p class="text-xs text-slate-400">Connect on Facebook</p>
+                    </div>
+                </div>
+                <i class="fas fa-chevron-right text-slate-500 group-hover:text-blue-400 transition-colors"></i>
+            </a>
+
+        </div>
+
+        <!-- Footer / Signature -->
+        <div class="mt-8 pt-6 border-t border-slate-800 text-center relative z-10">
+            <p class="text-xs text-slate-500 tracking-wider">
+                Developed by <span class="text-blue-400 font-semibold">Eng. Abdel Nasser</span>
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>
